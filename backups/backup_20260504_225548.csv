@@ -1,0 +1,4 @@
+Key,Value,Type
+users_cnt,6000,Integer
+last_backup,2025-04-05,String
+database_size_mb,6505.75,Double
